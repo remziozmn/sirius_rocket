@@ -1,0 +1,15 @@
+# STM32CubeIDE ve Derleme Dosyaları
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.su
+*.list
+
+# IDE Ayar Dosyaları
+.settings/
+.mxproject
+*.launch
